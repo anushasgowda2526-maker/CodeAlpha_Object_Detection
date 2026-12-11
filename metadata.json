@@ -1,0 +1,8 @@
+{
+  "name": "Vision AI",
+  "description": "Intelligent Object Detection and Visual Analysis powered by Google Gemini Vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
